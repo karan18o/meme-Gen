@@ -1,0 +1,15 @@
+{
+  "name": "meme_caption_agent",
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "meme_caption_agent_bg.wasm",
+    "meme_caption_agent.js",
+    "meme_caption_agent.d.ts"
+  ],
+  "main": "meme_caption_agent.js",
+  "types": "meme_caption_agent.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
